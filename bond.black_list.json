@@ -103854,13 +103854,6 @@
         "partial_ban": false
       },
       {
-        "s": "BSE:87BFL29",
-        "f": [
-          "outstanding_amount less 100M USD"
-        ],
-        "partial_ban": false
-      },
-      {
         "s": "BSE:87CFSL29",
         "f": [
           "outstanding_amount less 100M USD"
@@ -120574,7 +120567,8 @@
       {
         "s": "BVB:R2612A",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -137107,6 +137101,13 @@
         "partial_ban": false
       },
       {
+        "s": "EURONEXT:ERUGA01_PRO",
+        "f": [
+          "issue_status matured or redeemed"
+        ],
+        "partial_ban": false
+      },
+      {
         "s": "EURONEXT:ETACV",
         "f": [
           "issue_amount less 1000"
@@ -143367,6 +143368,7 @@
         "s": "EURONEXT:FR001401C3T4",
         "f": [
           "empty symbol",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -163962,6 +163964,13 @@
         "partial_ban": false
       },
       {
+        "s": "EUROTLX:XS2316244065",
+        "f": [
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
         "s": "EUROTLX:XS2322452553",
         "f": [
           "outstanding_amount less 100M USD"
@@ -165498,6 +165507,7 @@
         "s": "FINRA:ACA5871847",
         "f": [
           "empty symbol",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -188942,7 +188952,7 @@
         "s": "FINRA:BAC6235267",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -189975,9 +189985,24 @@
         "partial_ban": false
       },
       {
+        "s": "FINRA:BAC6598850",
+        "f": [
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
         "s": "FINRA:BAC6598853",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
+        "s": "FINRA:BAC6598854",
+        "f": [
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -190295,6 +190320,13 @@
         "s": "FINRA:BAPC6542652",
         "f": [
           "empty symbol"
+        ],
+        "partial_ban": false
+      },
+      {
+        "s": "FINRA:BAPC6560794",
+        "f": [
+          "issue_status matured or redeemed"
         ],
         "partial_ban": false
       },
@@ -212311,6 +212343,7 @@
       {
         "s": "FINRA:BXMT5266209",
         "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -222071,6 +222104,20 @@
         "s": "FINRA:C6587921",
         "f": [
           "empty symbol",
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
+        "s": "FINRA:C6587942",
+        "f": [
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
+        "s": "FINRA:C6587943",
+        "f": [
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -239417,14 +239464,16 @@
       {
         "s": "FINRA:DB6589695",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
       {
         "s": "FINRA:DB6589696",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -248502,7 +248551,7 @@
       {
         "s": "FINRA:F5314137",
         "f": [
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -248951,7 +249000,7 @@
       {
         "s": "FINRA:F5956487",
         "f": [
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -264855,7 +264904,8 @@
       {
         "s": "FINRA:FFCD5718083",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -264878,7 +264928,8 @@
       {
         "s": "FINRA:FFCD5719437",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -267901,7 +267952,8 @@
       {
         "s": "FINRA:FFCD5961070",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -270135,7 +270187,8 @@
       {
         "s": "FINRA:FFCD6099781",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -351413,7 +351466,8 @@
         "s": "FINRA:FHLN6230964",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -372854,6 +372908,13 @@
         "partial_ban": false
       },
       {
+        "s": "FINRA:FHLN6601121",
+        "f": [
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
         "s": "FINRA:FHLN6601123",
         "f": [
           "empty symbol"
@@ -372891,7 +372952,8 @@
       {
         "s": "FINRA:FHLN6601261",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -396150,7 +396212,8 @@
       {
         "s": "FINRA:FMCC6236953",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -396196,7 +396259,8 @@
       {
         "s": "FINRA:FMCC6238298",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -405004,7 +405068,8 @@
       {
         "s": "FINRA:FNMA5089733",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -417144,7 +417209,7 @@
         "s": "FINRA:FNMA6265057",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -448328,7 +448393,7 @@
         "s": "FINRA:GSGR6230787",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -451952,6 +452017,7 @@
       {
         "s": "FINRA:HMHC3687109",
         "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -479609,7 +479675,8 @@
       {
         "s": "FINRA:MET4436122",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -492537,6 +492604,7 @@
       {
         "s": "FINRA:NEXA5002161",
         "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -509834,7 +509902,6 @@
       {
         "s": "FINRA:QGEN6603434",
         "f": [
-          "empty nominal_value",
           "empty symbol"
         ],
         "partial_ban": false
@@ -509842,7 +509909,6 @@
       {
         "s": "FINRA:QGEN6603435",
         "f": [
-          "empty nominal_value",
           "empty symbol"
         ],
         "partial_ban": false
@@ -512160,7 +512226,7 @@
       {
         "s": "FINRA:RY5314896",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed"
         ],
         "partial_ban": false
       },
@@ -518338,7 +518404,7 @@
         "s": "FINRA:SCGL6250787",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -519151,6 +519217,7 @@
       {
         "s": "FINRA:SGCF5181211",
         "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -522665,7 +522732,6 @@
       {
         "s": "FINRA:SVNZ6392672",
         "f": [
-          "empty nominal_value",
           "empty symbol"
         ],
         "partial_ban": false
@@ -527118,7 +527184,15 @@
       {
         "s": "FINRA:TD6601160",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
+        "s": "FINRA:TD6601163",
+        "f": [
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -527297,6 +527371,7 @@
       {
         "s": "FINRA:TEP4541275",
         "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -539121,7 +539196,7 @@
       {
         "s": "FINRA:WFC4432825",
         "f": [
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -544290,6 +544365,7 @@
       {
         "s": "FINRA:WWYN5849150",
         "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -544890,6 +544966,7 @@
       {
         "s": "FINRA:ZHEN4870462",
         "f": [
+          "current_yield",
           "issue_status matured or redeemed"
         ],
         "partial_ban": false
@@ -587125,6 +587202,14 @@
         "partial_ban": false
       },
       {
+        "s": "FWB:US98978VAY9",
+        "f": [
+          "issue_status matured or redeemed",
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
         "s": "FWB:US98980AAB1",
         "f": [
           "outstanding_amount less 100M USD"
@@ -592993,7 +593078,8 @@
       {
         "s": "GETTEX:A19AW2",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -594116,7 +594202,8 @@
       {
         "s": "GETTEX:A2R3WE",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -594157,7 +594244,8 @@
       {
         "s": "GETTEX:A2R4JL",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -594536,6 +594624,14 @@
       {
         "s": "GETTEX:A351U9",
         "f": [
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
+        "s": "GETTEX:A351UB",
+        "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -597985,7 +598081,8 @@
       {
         "s": "GPW:BXF1229",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -615957,6 +616054,7 @@
       {
         "s": "HKEX:4596",
         "f": [
+          "current_yield",
           "empty symbol",
           "issue_status matured or redeemed"
         ],
@@ -620455,7 +620553,8 @@
       {
         "s": "LS:A19AW2",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -623924,7 +624023,8 @@
         "s": "LS:A2R3WE",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -639115,7 +639215,8 @@
       {
         "s": "LSX:A19AW2",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -642339,7 +642440,8 @@
         "s": "LSX:A2R3WE",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -726367,7 +726469,7 @@
       {
         "s": "NSE:116VCCL26A.N0",
         "f": [
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -758933,7 +759035,7 @@
         "s": "NSE:850TPL26.N0",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -760564,7 +760666,7 @@
       {
         "s": "NSE:915APSBC26.N0",
         "f": [
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -780690,7 +780792,8 @@
         "s": "SSE:160206",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -795517,7 +795620,8 @@
       {
         "s": "SSE:184166",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -795538,7 +795642,8 @@
       {
         "s": "SSE:184170",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -818234,7 +818339,8 @@
       {
         "s": "SSE:238449",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -818262,7 +818368,8 @@
       {
         "s": "SSE:238453",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -818276,7 +818383,8 @@
       {
         "s": "SSE:238456",
         "f": [
-          "empty symbol"
+          "empty symbol",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -819577,7 +819685,8 @@
       {
         "s": "SWB:BE0002660414",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -832865,7 +832974,8 @@
       {
         "s": "SWB:DE000LB2CQC7",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -847015,6 +847125,7 @@
       {
         "s": "SWB:USG7777BAA29",
         "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -847596,7 +847707,8 @@
       {
         "s": "SWB:XS0866897829",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -847696,7 +847808,8 @@
       {
         "s": "SWB:XS1538284230",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -848120,7 +848233,8 @@
       {
         "s": "SWB:XS2015240083",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -848482,7 +848596,8 @@
       {
         "s": "SWB:XS2319520719",
         "f": [
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -849716,6 +849831,7 @@
       {
         "s": "SWB:XS3255373964",
         "f": [
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
@@ -854015,7 +854131,8 @@
         "s": "SZSE:104727",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past"
+          "issue_status null AND mat_date past",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -854023,7 +854140,8 @@
         "s": "SZSE:104728",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed",
+          "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
       },
@@ -887066,7 +887184,7 @@
         "s": "TASE:DIFI.P5",
         "f": [
           "close_pct over 500",
-          "issue_status null AND mat_date past"
+          "issue_status matured or redeemed"
         ],
         "partial_ban": false
       },
@@ -888084,6 +888202,13 @@
       },
       {
         "s": "TASE:SHVL.B2",
+        "f": [
+          "outstanding_amount less 100M USD"
+        ],
+        "partial_ban": false
+      },
+      {
+        "s": "TASE:SILV.B2",
         "f": [
           "outstanding_amount less 100M USD"
         ],
@@ -906587,7 +906712,7 @@
         "s": "VIE:XS3205827333",
         "f": [
           "empty symbol",
-          "issue_status null AND mat_date past",
+          "issue_status matured or redeemed",
           "outstanding_amount less 100M USD"
         ],
         "partial_ban": false
